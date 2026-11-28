@@ -19,5 +19,3 @@ cd front-end
 npm install
 npm run dev
 
-## Configuration
-A3mel fichier `.env` fil back-end w fil front-end (ma7souch fil GitHub).
