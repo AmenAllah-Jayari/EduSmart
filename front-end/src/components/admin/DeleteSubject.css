@@ -1,0 +1,128 @@
+/* الحاوية الكبرى - قربناها لليسار شوية */
+.delete-subject-page {
+  padding: 10px;
+  margin-left: 200px;/* نقصنا المسافة باش يقرب للـ Sidebar */
+  margin-right: 100px;
+  transition: all 0.3s ease;
+}
+
+.subject-title {
+  text-align: center;
+  color: #2c2c3e;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+/* بار البحث - كبرناه وزدنا فيه أيقونة */
+.search-bar-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+  position: relative; /* مهم جداً لوضع الأيقونة داخل الحقل */
+  width: 100%;
+}
+
+.search-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 600px; /* كبرنا العرض */
+}
+
+.search-input {
+  width: 100%;
+  padding: 15px 20px 15px 45px; /* مساحة إضافية لليسار للأيقونة */
+  font-size: 1.1rem;
+  border-radius: 30px;
+  border: 2px solid #ddd;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.2);
+}
+
+.search-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  font-size: 1.2rem;
+}
+
+/* شبكة المواد */
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* بطاقة المادة */
+.subject-card-admin {
+  background: #fff;
+  border-radius: 18px;
+  padding: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+  border: 1px solid #eee;
+}
+
+.image-wrapper {
+  position: relative;
+  height: 160px;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.subject-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.subject-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+/* الأزرار */
+.admin-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-delete-main {
+  flex: 1;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-view-plan {
+  flex: 3;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-view-plan.inactive { background-color: #3b82f6; color: white; }
+.btn-view-plan.active { background-color: #6c757d; color: white; }

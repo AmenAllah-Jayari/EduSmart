@@ -1,0 +1,215 @@
+/* PAGE FULL WIDTH + FULL HEIGHT */
+.plan-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 0;
+  box-sizing: border-box;
+  background-color: #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* HEADER */
+.plan-header {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.plan-title {
+  font-size: 46px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.plan-subtitle {
+  color: #475569;
+  font-size: 18px;
+}
+
+/* LIST */
+.theme-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+/* ================= ROW ================= */
+.theme-row {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 24px 32px;
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px rgba(0,0,0,.05);
+  position: relative;
+  overflow: hidden;
+  transition: .3s cubic-bezier(0.4,0,0.2,1);
+}
+
+.theme-row::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(#3b82f6,#8b5cf6);
+  opacity: 0;
+  transition: .3s;
+}
+
+.theme-row:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0,0,0,.08);
+}
+
+.theme-row:hover::before {
+  opacity: 1;
+}
+
+/* INFO */
+.theme-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+}
+
+.theme-number {
+  background: #3b82f6;
+  color: white;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.theme-text h3 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 21px;
+}
+
+.theme-text p {
+  margin: 4px 0 0 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* ACTIONS → كلهم في سطر واحد */
+.theme-actions {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+}
+
+/* زر + badge */
+.action-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* BUTTONS */
+.form-button-plan {
+  padding: 10px 22px;
+  border-radius: 20px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+  width: 120px;
+  font-size: 15px;
+}
+
+.form-button-plan:hover {
+  background: #2563eb;
+}
+
+.quiz-cour-btn {
+  background: #8b5cf6;
+}
+
+.quiz-cour-btn:hover {
+  background: #7c3aed;
+}
+
+/* SCORE */
+.score-badge-quiz {
+  font-size: 13px;
+  font-weight: bold;
+  color: #059669;
+  background: #ecfdf5;
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1px solid #10b981;
+  position: relative;
+  top: 10px;   /* بدّل الرقم كيما تحب */
+}
+
+/* COMPLETION */
+.completion-status-quiz {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.fully-completed {
+  color: #b45309;
+  background: #fffbeb;
+  padding: 8px 14px;
+  font-weight: bold;
+  font-size: 13px;
+  border-radius: 20px;
+  border: 1px solid #facc15;
+  position: relative;
+  top: 10px;   /* نفس القيمة متاع score-badge */
+}
+
+.in-progress {
+  color: #94a3b8;
+  font-size: 13px;
+  font-style: italic;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .theme-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .theme-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .completion-status {
+    margin-left: 0;
+    align-self: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .plan-title {
+    font-size: 34px;
+  }
+
+  .form-button-plan {
+    font-size: 14px;
+    padding: 9px 18px;
+  }
+}

@@ -1,0 +1,101 @@
+.subject-page {
+  min-height: 100vh;
+  padding: 50px 80px; /* زدت شوية باش title يطلع فوق */
+  position: relative;
+  z-index: 2;
+}
+
+/* TITLE SAME AS HOME */
+.subject-title {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 40px; /* شوية فاصلة تحت */
+  background: linear-gradient(
+    90deg,
+    #03145e,
+    #3b82f6,
+    #8b5cf6,
+    #d946ef,
+    #90238e
+  );
+  line-height:1.3;
+  padding-bottom: 6px;
+  background-size: 300% 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: gradientMove 6s ease infinite;
+}
+
+/* BUTTONS SAME AS GET STARTED */
+.level-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 60px;
+}
+
+/* reuse your button */
+.level-buttons .form-button {
+  padding: 14px 44px;
+}
+
+/* GRID 3 COLS */
+.subject-grid-1{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 matières في صف */
+  gap: 35px; /* نقصت شوي المسافة */
+}
+
+/* CARD */
+.subject-card-1{
+  position: relative;
+  height: 280px; /* نقصت الحجم باش يكون أصغر */
+  border-radius: 26px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  transition: transform 0.4s ease;
+}
+
+.subject-card-1:hover{
+  transform: translateY(-8px) scale(1.02);
+}
+
+.subject-card-1 img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* OVERLAY */
+.subject-overlay-1{
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(3, 20, 94, 0.8),
+    rgba(0, 0, 0, 0.1)
+  );
+  display: flex;
+  align-items: flex-end;
+  padding: 25px;
+}
+
+.subject-overlay-1 h3{
+  color: white;
+  font-size: 24px; /* صغرت شوي الحجم */
+  font-weight: 700;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+  .subject-grid-1{
+    grid-template-columns: repeat(2, 1fr); /* 2 matières للتابلت */
+  }
+}
+
+@media (max-width: 700px) {
+  .subject-grid-1{
+    grid-template-columns: 1fr; /* 1 matière للموبايل */
+  }
+}

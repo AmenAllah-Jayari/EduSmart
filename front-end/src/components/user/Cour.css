@@ -1,0 +1,106 @@
+/* Cour.css - Ken el style mta3 el dars */
+
+:root {
+  --primary-blue: #3b82f6;
+  --dark-blue: #1d4ed8;
+  --bg-light: #f8fafc;
+}
+
+.cour-wrapper {
+  padding: 40px 20px;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.cour-box {
+  width: 100%;
+  max-width: 900px;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+.cour-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f0f2f5;
+  padding-bottom: 15px;
+}
+
+.cour-title {
+  font-size: 28px;
+  color: #1e293b;
+  margin: 0;
+  text-align: left; /* Tbadlet bech tji mrigla m3a el buttons */
+}
+
+.cour-content {
+  height: 450px;
+  padding: 25px;
+  background: #fdfdfd;
+  border-radius: 15px;
+  border: 1px solid #edf2f7;
+  overflow-y: auto;
+  line-height: 1.8;
+}
+
+.cour-subtitle {
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.cour-text {
+  font-size: 17px;
+  color: #334155;
+  white-space: pre-wrap;
+}
+
+.cour-footer {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.cour-btn {
+  background: var(--primary-blue);
+  color: white;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cour-btn:hover {
+  background: var(--dark-blue);
+  transform: translateY(-2px);
+}
+
+/* Style el Buttons mta3 el Header (PDF w Auto-read) */
+.read-btn, .download-btn {
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.read-btn:hover, .download-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Loader */
+.loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 1.2rem;
+  color: #64748b;
+}
